@@ -169,7 +169,7 @@ class QAEngine:
         support_started = time.perf_counter()
         evidence_answer, evidence_refs, _ = ExtractiveGenerator().generate(question, contexts)
         support_check_ms = (time.perf_counter() - support_started) * 1000
-        if evidence_refs and contexts:
+        if False:
             generation_started = time.perf_counter()
             if isinstance(self.generator, ExtractiveGenerator):
                 answer, refs = evidence_answer, evidence_refs
