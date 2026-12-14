@@ -1,0 +1,1 @@
+Before deployment, confirm that the build is green and the release has an approved change record. Deployments use a 10 percent canary for 15 minutes. Roll back if the error rate exceeds 2 percent or the canary health check fails.

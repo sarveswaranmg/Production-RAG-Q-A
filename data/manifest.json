@@ -1,0 +1,327 @@
+{
+  "hr/hr_travel_policy.md": {
+    "doc_id": "hr_travel_policy",
+    "title": "Travel and Expense Policy",
+    "department": "hr",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "hr/hr_onboarding.docx": {
+    "doc_id": "hr_onboarding",
+    "title": "New Employee Onboarding Checklist",
+    "department": "hr",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "hr/hr_leave_policy.txt": {
+    "doc_id": "hr_leave_policy",
+    "title": "Leave and Time Off Policy",
+    "department": "hr",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "hr/hr_benefits.pdf": {
+    "doc_id": "hr_benefits",
+    "title": "Employee Benefits Summary",
+    "department": "hr",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "hr/hr_performance.md": {
+    "doc_id": "hr_performance",
+    "title": "Performance Review Guidelines",
+    "department": "hr",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "hr/hr_hiring.docx": {
+    "doc_id": "hr_hiring",
+    "title": "Hiring and Interview Guidelines",
+    "department": "hr",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "finance/fin_q3_results.txt": {
+    "doc_id": "fin_q3_results",
+    "title": "Quarter Three Financial Results",
+    "department": "finance",
+    "access_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance/fin_expenses.md": {
+    "doc_id": "fin_expenses",
+    "title": "Expense Reimbursement Standard",
+    "department": "finance",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "finance/fin_forecast.pdf": {
+    "doc_id": "fin_forecast",
+    "title": "Annual Budget Forecast",
+    "department": "finance",
+    "access_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance/fin_invoice.docx": {
+    "doc_id": "fin_invoice",
+    "title": "Invoice Processing Standard",
+    "department": "finance",
+    "access_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance/fin_procurement.txt": {
+    "doc_id": "fin_procurement",
+    "title": "Purchasing and Procurement Policy",
+    "department": "finance",
+    "access_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance/fin_payroll.md": {
+    "doc_id": "fin_payroll",
+    "title": "Payroll Calendar",
+    "department": "finance",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "engineering/eng_incident.md": {
+    "doc_id": "eng_incident",
+    "title": "Production Incident Response",
+    "department": "engineering",
+    "access_roles": [
+      "engineering_manager",
+      "executive"
+    ]
+  },
+  "engineering/eng_deploy.txt": {
+    "doc_id": "eng_deploy",
+    "title": "Deployment Runbook",
+    "department": "engineering",
+    "access_roles": [
+      "engineering_manager",
+      "executive"
+    ]
+  },
+  "engineering/eng_api.docx": {
+    "doc_id": "eng_api",
+    "title": "API Design Standards",
+    "department": "engineering",
+    "access_roles": [
+      "engineering_manager",
+      "executive"
+    ]
+  },
+  "engineering/eng_architecture.pdf": {
+    "doc_id": "eng_architecture",
+    "title": "Platform Architecture Overview",
+    "department": "engineering",
+    "access_roles": [
+      "engineering_manager",
+      "executive"
+    ]
+  },
+  "engineering/eng_data_retention.md": {
+    "doc_id": "eng_data_retention",
+    "title": "Data Retention Standard",
+    "department": "engineering",
+    "access_roles": [
+      "legal_counsel",
+      "executive",
+      "engineering_manager",
+      "executive"
+    ]
+  },
+  "engineering/eng_slo.txt": {
+    "doc_id": "eng_slo",
+    "title": "Service Reliability Objectives",
+    "department": "engineering",
+    "access_roles": [
+      "engineering_manager",
+      "executive"
+    ]
+  },
+  "engineering/eng_code_review.md": {
+    "doc_id": "eng_code_review",
+    "title": "Code Review Standard",
+    "department": "engineering",
+    "access_roles": [
+      "engineering_manager",
+      "executive"
+    ]
+  },
+  "engineering/eng_security.pdf": {
+    "doc_id": "eng_security",
+    "title": "Information Security Standard",
+    "department": "engineering",
+    "access_roles": [
+      "legal_counsel",
+      "executive",
+      "engineering_manager",
+      "executive",
+      "executive"
+    ]
+  },
+  "legal/legal_contracts.md": {
+    "doc_id": "legal_contracts",
+    "title": "Contract Approval Policy",
+    "department": "legal",
+    "access_roles": [
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "legal/legal_privacy.docx": {
+    "doc_id": "legal_privacy",
+    "title": "Privacy Addendum",
+    "department": "legal",
+    "access_roles": [
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "legal/legal_vendor.txt": {
+    "doc_id": "legal_vendor",
+    "title": "Vendor Terms Guide",
+    "department": "legal",
+    "access_roles": [
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "legal/legal_records.md": {
+    "doc_id": "legal_records",
+    "title": "Records Retention Schedule",
+    "department": "legal",
+    "access_roles": [
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "legal/legal_sla.pdf": {
+    "doc_id": "legal_sla",
+    "title": "Customer Service Commitment",
+    "department": "legal",
+    "access_roles": [
+      "legal_counsel",
+      "executive",
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "sales/sales_pricing.docx": {
+    "doc_id": "sales_pricing",
+    "title": "Sales Pricing Guidance",
+    "department": "sales",
+    "access_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "marketing/mkt_brand.txt": {
+    "doc_id": "mkt_brand",
+    "title": "Brand and Communications Guide",
+    "department": "marketing",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "operations/ops_support_hours.md": {
+    "doc_id": "ops_support_hours",
+    "title": "Internal Support Hours",
+    "department": "operations",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "operations/ops_emergency.txt": {
+    "doc_id": "ops_emergency",
+    "title": "Office Emergency Procedures",
+    "department": "operations",
+    "access_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "engineering_manager",
+      "legal_counsel",
+      "executive"
+    ]
+  },
+  "executive/exec_strategy.pdf": {
+    "doc_id": "exec_strategy",
+    "title": "Board Strategy Brief",
+    "department": "executive",
+    "access_roles": [
+      "executive"
+    ]
+  }
+}

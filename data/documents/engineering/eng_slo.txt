@@ -1,0 +1,1 @@
+The customer API monthly availability objective is 99.9 percent. The p95 latency objective is below 300 milliseconds. Error-budget policy requires a release pause when more than half of the monthly budget is consumed.
